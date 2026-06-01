@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web3 Bootcamp — The Internet's Future, Explained Simply</title>
+  <meta name="description" content="A free, jargon-free bootcamp that teaches blockchain, crypto, and Web3 from scratch — even if you've never heard these words before." />
+  <meta property="og:title" content="Web3 Bootcamp — No Jargon. Just Learning." />
+  <meta property="og:description" content="Blockchain, crypto, and Web3 made simple. Start from zero and understand the future of the internet." />
+
+  <!-- Fonts -->
+  <link href="https://api.fontshare.com/v2/css?f[]=chillax@400,500,600,700,800&f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./base.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="site-header">
+  <div class="container">
+    <nav class="nav" aria-label="Main navigation">
+
+      <!-- Logo -->
+      <a href="#" class="nav__logo" aria-label="Web3 Bootcamp home">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="var(--color-primary)"/>
+          <!-- Chain link shape -->
+          <path d="M10 18 C10 13 14 10 18 10" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <path d="M26 18 C26 23 22 26 18 26" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <circle cx="18" cy="18" r="4.5" stroke="#fff" stroke-width="2.5" fill="none"/>
+          <circle cx="10" cy="18" r="3" fill="var(--color-accent)"/>
+          <circle cx="26" cy="18" r="3" fill="var(--color-accent)"/>
+        </svg>
+        <span class="nav__logo-text">Web<span>3</span> Bootcamp</span>
+      </a>
+
+      <!-- Links (desktop) -->
+      <div class="nav__links-wrap" id="nav-menu">
+        <ul class="nav__links">
+          <li><a href="#what-is-web3">Start Here</a></li>
+          <li><a href="#modules">Modules</a></li>
+          <li><a href="#quiz">Quiz Yourself</a></li>
+          <li><a href="#glossary">Glossary</a></li>
+        </ul>
+      </div>
+
+      <div class="nav__actions">
+        <button class="btn-theme" data-theme-toggle aria-label="Switch to dark mode">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <a href="#modules" class="btn btn--primary">Start Learning</a>
+        <button class="nav__mobile-toggle" id="mobile-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="hero__grid-lines" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero__content">
+
+      <div class="hero__badge" role="text">
+        <span>🚀</span>
+        Free Bootcamp · No Tech Experience Needed
+      </div>
+
+      <h1 class="hero__title" id="hero-title">
+        The Future of the<br><span class="highlight">Internet</span>, Finally<br><span class="highlight-gold">Explained</span>
+      </h1>
+
+      <p class="hero__subtitle">
+        You've heard the words — blockchain, crypto, Web3, NFTs. But what do they actually mean?
+        This bootcamp breaks it all down in plain English, starting from scratch.
+        No coding. No finance degree. Just you and a curious mind.
+      </p>
+
+      <div class="hero__cta">
+        <a href="#modules" class="btn btn--primary btn--lg">
+          Start Module 1 — Free →
+        </a>
+        <a href="#what-is-web3" class="btn btn--outline btn--lg">
+          What even is this?
+        </a>
+      </div>
+
+      <div class="hero__stats" role="list">
+        <div class="hero__stat" role="listitem">
+          <div class="hero__stat-number">6<span> Modules</span></div>
+          <div class="hero__stat-label">From zero to confident</div>
+        </div>
+        <div class="hero__stat" role="listitem">
+          <div class="hero__stat-number">0<span> Jargon</span></div>
+          <div class="hero__stat-label">Real words, real examples</div>
+        </div>
+        <div class="hero__stat" role="listitem">
+          <div class="hero__stat-number">100<span>% Free</span></div>
+          <div class="hero__stat-label">Always, no catch</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPLAINER ===================== -->
+<section class="explainer" id="what-is-web3" aria-labelledby="explainer-title">
+  <div class="container container--narrow">
+
+    <span class="section-eyebrow">Start Here</span>
+    <h2 class="section-title" id="explainer-title">Let's clear the air first</h2>
+    <p class="section-subtitle">
+      Everyone acts like blockchain and crypto are rocket science.
+      They're not. Here's the truth — explained like you're a smart person who just hasn't heard this stuff before.
+    </p>
+
+    <div class="explainer__grid">
+
+      <!-- What is the Internet -->
+      <div class="explainer-card reveal">
+        <div class="explainer-card__icon" aria-hidden="true">🌐</div>
+        <h3 class="explainer-card__title">What is the regular internet?</h3>
+        <p class="explainer-card__text">
+          Right now, the internet is run by big companies. When you post a photo, it lives on
+          <em>Facebook's</em> computers. When you buy something, it goes through
+          <em>Amazon's</em> computers. These companies are in charge — they can delete your account,
+          charge you fees, or share your data. You don't really own anything.
+        </p>
+        <p class="explainer-card__text">
+          That's the internet most of us grew up with — call it <strong>Web2</strong>.
+        </p>
+        <div class="analogy-box" role="note">
+          <span class="analogy-box__label">Think of it like:</span>
+          <span class="analogy-box__text">Renting an apartment. You live there, but the landlord makes the rules and could change them anytime.</span>
+        </div>
+      </div>
+
+      <!-- What is Web3 -->
+      <div class="explainer-card reveal">
+        <div class="explainer-card__icon" aria-hidden="true">🔗</div>
+        <h3 class="explainer-card__title">So what's Web3?</h3>
+        <p class="explainer-card__text">
+          Web3 is the idea that the internet should be owned by <em>the people who use it</em> — not corporations.
+          Instead of one company keeping all the records on their private computer, thousands of computers
+          around the world all keep the same record at the same time. Nobody is in charge. Nobody can cheat.
+        </p>
+        <p class="explainer-card__text">
+          That shared record system? That's <strong>blockchain</strong>. It's just a fancy word for a shared notebook
+          that nobody can secretly edit.
+        </p>
+        <div class="analogy-box" role="note">
+          <span class="analogy-box__label">Think of it like:</span>
+          <span class="analogy-box__text">Owning your home. You have the deed. No landlord can kick you out or change the rules on you.</span>
+        </div>
+      </div>
+
+      <!-- What is Blockchain -->
+      <div class="explainer-card reveal">
+        <div class="explainer-card__icon" aria-hidden="true">📒</div>
+        <h3 class="explainer-card__title">Blockchain — in one sentence</h3>
+        <p class="explainer-card__text">
+          Imagine a Google Doc that <strong>everyone can see</strong>, but <strong>no one can edit or delete</strong>.
+          Every time someone writes something new (like "Sarah sent $10 to Jake"), it gets added to the bottom
+          of the doc. Thousands of computers around the world all have a copy of this same doc.
+        </p>
+        <p class="explainer-card__text">
+          If someone tries to cheat and change an old entry, every other computer immediately notices it doesn't match.
+          The cheat gets rejected. That's why it's called a "trustless" system — you don't need to trust
+          any one person, because the rules are enforced by math.
+        </p>
+        <div class="analogy-box" role="note">
+          <span class="analogy-box__label">Think of it like:</span>
+          <span class="analogy-box__text">A public bulletin board in the middle of town that thousands of people are all watching. Anyone can read it, but if you try to erase something — everyone sees you do it.</span>
+        </div>
+      </div>
+
+      <!-- What is Crypto -->
+      <div class="explainer-card reveal">
+        <div class="explainer-card__icon" aria-hidden="true">🪙</div>
+        <h3 class="explainer-card__title">What about cryptocurrency?</h3>
+        <p class="explainer-card__text">
+          Cryptocurrency is just digital money that lives on a blockchain. Regular money needs a bank
+          to say "yes, this dollar exists." Crypto doesn't need a bank — the blockchain itself keeps track
+          of who owns what.
+        </p>
+        <p class="explainer-card__text">
+          <strong>Bitcoin</strong> was the first one. <strong>Ethereum</strong> added the ability to run programs
+          on top of the money system (think of tiny contracts that automatically pay out when certain conditions are met).
+          There are now thousands of different cryptocurrencies — most of them aren't very useful, but the concept is real.
+        </p>
+        <div class="analogy-box" role="note">
+          <span class="analogy-box__label">Think of it like:</span>
+          <span class="analogy-box__text">A poker chip at a casino — it represents real value, but only within that system. Except with crypto, the "casino" is worldwide and open to everyone 24/7.</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HOW IT WORKS ===================== -->
+<section class="how-it-works" aria-labelledby="how-title">
+  <div class="container">
+    <span class="section-eyebrow">How a Transaction Works</span>
+    <h2 class="section-title" id="how-title">What actually happens when you send crypto?</h2>
+    <p class="section-subtitle">
+      Let's say you send your friend 5 dollars worth of Bitcoin. Here's exactly what happens — no technical words, we promise.
+    </p>
+
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step__number" aria-hidden="true">1</div>
+        <h3 class="step__title">You say "send it"</h3>
+        <p class="step__text">
+          You type in your friend's address (like an email address, but for crypto) and hit send.
+          Your request goes out to the network.
+        </p>
+      </div>
+      <div class="step reveal">
+        <div class="step__number" aria-hidden="true">2</div>
+        <h3 class="step__title">Thousands of computers check it</h3>
+        <p class="step__text">
+          Thousands of computers (called "nodes") around the world look at your request and check:
+          Do you actually have 5 dollars? Is the address real? Does it all add up?
+        </p>
+      </div>
+      <div class="step reveal">
+        <div class="step__number" aria-hidden="true">3</div>
+        <h3 class="step__title">They all agree</h3>
+        <p class="step__text">
+          If everyone agrees (and they will, because math), the transaction gets officially approved.
+          This is called "consensus" — the network reached an agreement.
+        </p>
+      </div>
+      <div class="step reveal">
+        <div class="step__number" aria-hidden="true">4</div>
+        <h3 class="step__title">It's written in the notebook</h3>
+        <p class="step__text">
+          The transaction gets added to the blockchain — the shared notebook. Every computer updates
+          their copy. It's now permanent. Nobody can change or delete it.
+        </p>
+      </div>
+      <div class="step reveal">
+        <div class="step__number" aria-hidden="true">5</div>
+        <h3 class="step__title">Your friend has the money</h3>
+        <p class="step__text">
+          Done. No bank was involved. No middleman took a big fee. No waiting 3 business days.
+          The whole thing can take a few seconds to a few minutes.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MODULES ===================== -->
+<section class="modules" id="modules" aria-labelledby="modules-title">
+  <div class="container">
+    <div class="modules__header">
+      <span class="section-eyebrow">The Curriculum</span>
+      <h2 class="section-title" id="modules-title">6 Modules. Zero Confusion.</h2>
+      <p class="section-subtitle" style="margin-inline:auto;">
+        Each module builds on the last. We start with the absolute basics and work our way up —
+        at your pace, in your own words.
+      </p>
+    </div>
+
+    <div class="modules__grid">
+
+      <!-- Module 1 -->
+      <article class="module-card module-card--1 reveal" tabindex="0" role="region" aria-labelledby="mod1-title">
+        <div class="module-card__stripe" aria-hidden="true"></div>
+        <div class="module-card__header">
+          <span class="module-card__num">Module 01</span>
+          <span class="module-card__badge">Start Here</span>
+        </div>
+        <div class="module-card__icon" aria-hidden="true">🏠</div>
+        <h3 class="module-card__title" id="mod1-title">How the Internet Actually Works</h3>
+        <p class="module-card__desc">
+          Before Web3 makes sense, you need to understand the regular internet — who controls it, who owns your data, and why that matters.
+        </p>
+        <ul class="module-card__topics" aria-label="Topics covered">
+          <li>What the internet really is (not magic, promise)</li>
+          <li>Who controls the websites you use every day</li>
+          <li>Why "your" data isn't really yours</li>
+          <li>Web1 vs Web2 vs Web3 — the evolution</li>
+        </ul>
+        <div class="module-card__footer">
+          <span class="module-card__time">⏱ About 15 min</span>
+          <a href="#" class="module-card__link" aria-label="Start Module 1">Start lesson →</a>
+        </div>
+      </article>
+
+      <!-- Module 2 -->
+      <article class="module-card module-card--2 reveal" tabindex="0" role="region" aria-labelledby="mod2-title">
+        <div class="module-card__stripe" aria-hidden="true"></div>
+        <div class="module-card__header">
+          <span class="module-card__num">Module 02</span>
+        </div>
+        <div class="module-card__icon" aria-hidden="true">📒</div>
+        <h3 class="module-card__title" id="mod2-title">Blockchain: The Shared Notebook</h3>
+        <p class="module-card__desc">
+          Forget the technical stuff. We'll teach you what blockchain actually does, why it matters, and how a shared record system changes everything.
+        </p>
+        <ul class="module-card__topics" aria-label="Topics covered">
+          <li>What "decentralized" means in plain English</li>
+          <li>Why no one can cheat the blockchain</li>
+          <li>What a "block" and a "chain" literally are</li>
+          <li>Real-world things already using blockchain</li>
+        </ul>
+        <div class="module-card__footer">
+          <span class="module-card__time">⏱ About 20 min</span>
+          <a href="#" class="module-card__link" aria-label="Start Module 2">Start lesson →</a>
+        </div>
+      </article>
+
+      <!-- Module 3 -->
+      <article class="module-card module-card--3 reveal" tabindex="0" role="region" aria-labelledby="mod3-title">
+        <div class="module-card__stripe" aria-hidden="true"></div>
+        <div class="module-card__header">
+          <span class="module-card__num">Module 03</span>
+        </div>
+        <div class="module-card__icon" aria-hidden="true">🪙</div>
+        <h3 class="module-card__title" id="mod3-title">Crypto: Digital Money Explained</h3>
+        <p class="module-card__desc">
+          Bitcoin, Ethereum, altcoins — what are they, why do they have value, and how is this different from just using Venmo?
+        </p>
+        <ul class="module-card__topics" aria-label="Topics covered">
+          <li>Why Bitcoin was invented (the real story)</li>
+          <li>How crypto has "value" at all</li>
+          <li>Bitcoin vs. Ethereum — what's the difference?</li>
+          <li>Wallets: where crypto actually lives</li>
+          <li>How to NOT get scammed (very important)</li>
+        </ul>
+        <div class="module-card__footer">
+          <span class="module-card__time">⏱ About 25 min</span>
+          <a href="#" class="module-card__link" aria-label="Start Module 3">Start lesson →</a>
+        </div>
+      </article>
+
+      <!-- Module 4 -->
+      <article class="module-card module-card--4 reveal" tabindex="0" role="region" aria-labelledby="mod4-title">
+        <div class="module-card__stripe" aria-hidden="true"></div>
+        <div class="module-card__header">
+          <span class="module-card__num">Module 04</span>
+        </div>
+        <div class="module-card__icon" aria-hidden="true">📜</div>
+        <h3 class="module-card__title" id="mod4-title">Smart Contracts: Rules Without Lawyers</h3>
+        <p class="module-card__desc">
+          Imagine a contract that automatically enforces itself — no lawyers, no courts, no trust required. That's a smart contract.
+        </p>
+        <ul class="module-card__topics" aria-label="Topics covered">
+          <li>What a smart contract actually is</li>
+          <li>Real examples: insurance, voting, loans</li>
+          <li>Why Ethereum made smart contracts popular</li>
+          <li>What can go wrong (yes, sometimes things go wrong)</li>
+        </ul>
+        <div class="module-card__footer">
+          <span class="module-card__time">⏱ About 20 min</span>
+          <a href="#" class="module-card__link" aria-label="Start Module 4">Start lesson →</a>
+        </div>
+      </article>
+
+      <!-- Module 5 -->
+      <article class="module-card module-card--5 reveal" tabindex="0" role="region" aria-labelledby="mod5-title">
+        <div class="module-card__stripe" aria-hidden="true"></div>
+        <div class="module-card__header">
+          <span class="module-card__num">Module 05</span>
+        </div>
+        <div class="module-card__icon" aria-hidden="true">🖼️</div>
+        <h3 class="module-card__title" id="mod5-title">NFTs, DeFi & the Web3 World</h3>
+        <p class="module-card__desc">
+          NFTs got a bad reputation. DeFi sounds like sci-fi. Let's look past the hype and understand what these things actually are.
+        </p>
+        <ul class="module-card__topics" aria-label="Topics covered">
+          <li>NFTs: what "owning" a digital thing means</li>
+          <li>Why people paid millions for JPEGs (and why that bubble popped)</li>
+          <li>DeFi: banking without banks</li>
+          <li>DAOs: companies run by the members, not a CEO</li>
+        </ul>
+        <div class="module-card__footer">
+          <span class="module-card__time">⏱ About 25 min</span>
+          <a href="#" class="module-card__link" aria-label="Start Module 5">Start lesson →</a>
+        </div>
+      </article>
+
+      <!-- Module 6 -->
+      <article class="module-card module-card--6 reveal" tabindex="0" role="region" aria-labelledby="mod6-title">
+        <div class="module-card__stripe" aria-hidden="true"></div>
+        <div class="module-card__header">
+          <span class="module-card__num">Module 06</span>
+          <span class="module-card__badge">🏆 Final</span>
+        </div>
+        <div class="module-card__icon" aria-hidden="true">🧭</div>
+        <h3 class="module-card__title" id="mod6-title">What to Do With This Knowledge</h3>
+        <p class="module-card__desc">
+          Now that you get it — what's actually worth paying attention to? How do you stay safe? What's real vs. hype?
+        </p>
+        <ul class="module-card__topics" aria-label="Topics covered">
+          <li>How to safely buy your first crypto (if you want to)</li>
+          <li>Red flags: how to spot a scam from a mile away</li>
+          <li>What to read, follow, and ignore</li>
+          <li>The honest future of Web3 — optimism, but realistic</li>
+        </ul>
+        <div class="module-card__footer">
+          <span class="module-card__time">⏱ About 20 min</span>
+          <a href="#" class="module-card__link" aria-label="Start Module 6">Start lesson →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="testimonials" aria-labelledby="testimonials-title">
+  <div class="container">
+    <div class="testimonials__header">
+      <span class="section-eyebrow">From Real Learners</span>
+      <h2 class="section-title" id="testimonials-title">Proof it actually makes sense</h2>
+    </div>
+    <div class="testimonials__grid">
+
+      <div class="testimonial-card reveal">
+        <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+        <p class="testimonial-card__quote">
+          "I kept nodding along at dinner conversations about crypto and secretly Googling everything at home.
+          This bootcamp finally made it click. I now actually know what my nephew is talking about."
+        </p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar" aria-hidden="true">MB</div>
+          <div>
+            <div class="testimonial-card__name">Margaret B.</div>
+            <div class="testimonial-card__role">Retired teacher, Florida</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+        <p class="testimonial-card__quote">
+          "I work in marketing and my clients kept asking about 'NFT strategy.' After this course I could finally
+          have an honest conversation about what's worth pursuing and what's not."
+        </p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar" aria-hidden="true">DR</div>
+          <div>
+            <div class="testimonial-card__name">Danielle R.</div>
+            <div class="testimonial-card__role">Marketing Manager, Chicago</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+        <p class="testimonial-card__quote">
+          "I tried three YouTube videos about blockchain and got more confused every time.
+          The analogies in this bootcamp are genuinely brilliant. The bulletin board one? Perfect."
+        </p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar" aria-hidden="true">TK</div>
+          <div>
+            <div class="testimonial-card__name">Tom K.</div>
+            <div class="testimonial-card__role">Small business owner, Texas</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== QUIZ ===================== -->
+<section class="quiz-section" id="quiz" aria-labelledby="quiz-title">
+  <div class="container">
+    <div class="quiz-section__inner">
+      <span class="section-eyebrow">Test Your Knowledge</span>
+      <h2 class="section-title" id="quiz-title">Quick-fire quiz</h2>
+      <p class="section-subtitle" style="margin-inline:auto;">
+        Let's see what stuck. Don't worry — there's no grade, no judgment.
+        Just a fun way to check your understanding.
+      </p>
+
+      <!-- Progress -->
+      <div style="margin-top:var(--space-8);">
+        <div style="display:flex;justify-content:space-between;margin-bottom:var(--space-2);">
+          <span style="font-size:var(--text-sm);color:var(--color-text-muted);" id="quiz-progress-text">Question 1 of 5</span>
+          <span style="font-size:var(--text-sm);color:var(--color-primary);font-weight:600;" id="quiz-score-text">Score: 0</span>
+        </div>
+        <div class="progress-bar-wrap" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" aria-label="Quiz progress">
+          <div class="progress-bar" id="quiz-progress-bar" style="width:20%"></div>
+        </div>
+      </div>
+
+      <!-- Quiz Box -->
+      <div class="quiz-box" id="quiz-box">
+        <p class="quiz-question" id="quiz-question-text">Loading question...</p>
+        <div class="quiz-options" id="quiz-options" role="list"></div>
+        <div class="quiz-feedback" id="quiz-feedback" role="alert" aria-live="polite"></div>
+        <div class="quiz-nav">
+          <span class="quiz-progress" id="quiz-status"></span>
+          <button class="btn btn--primary" id="quiz-next-btn" style="display:none;">Next Question →</button>
+        </div>
+      </div>
+
+      <!-- Score screen (hidden initially) -->
+      <div class="quiz-score" id="quiz-score-screen" style="display:none;">
+        <div class="quiz-score__number" id="quiz-final-score">0/5</div>
+        <p class="quiz-score__label" id="quiz-final-msg">Let's see how you did!</p>
+        <div style="margin-top:var(--space-8);display:flex;gap:var(--space-3);justify-content:center;flex-wrap:wrap;">
+          <button class="btn btn--primary btn--lg" onclick="restartQuiz()">Take it Again</button>
+          <a href="#modules" class="btn btn--outline btn--lg">Go to Modules</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GLOSSARY ===================== -->
+<section class="glossary" id="glossary" aria-labelledby="glossary-title">
+  <div class="container">
+    <div class="glossary__header">
+      <span class="section-eyebrow">Plain English Dictionary</span>
+      <h2 class="section-title" id="glossary-title">Every confusing word, explained</h2>
+      <p class="section-subtitle" style="margin-inline:auto;">
+        You'll hear these terms constantly. Here's what they actually mean.
+      </p>
+    </div>
+    <div class="glossary-grid">
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">Blockchain</div>
+        <p class="glossary-item__def">A shared digital notebook that thousands of computers keep a copy of. Once something's written in it, nobody can change it. That's what makes it trustworthy.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">Cryptocurrency</div>
+        <p class="glossary-item__def">Digital money that uses blockchain to track who owns what, instead of relying on a bank. Bitcoin and Ethereum are the most well-known examples.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">Bitcoin (BTC)</div>
+        <p class="glossary-item__def">The very first cryptocurrency, invented in 2009. It's like digital gold — limited in supply, and people hold it hoping it keeps its value over time.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">Ethereum (ETH)</div>
+        <p class="glossary-item__def">A cryptocurrency that also lets developers build programs (called "smart contracts") on top of it. Think of it as a crypto platform, not just a coin.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">Wallet</div>
+        <p class="glossary-item__def">An app or device that stores your access to your crypto. It doesn't actually hold the coins — it holds the password (called a "key") that proves the coins are yours.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">Smart Contract</div>
+        <p class="glossary-item__def">A self-executing agreement written in code. When certain conditions are met, it automatically does what it was programmed to do — no human needed to approve it.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">NFT (Non-Fungible Token)</div>
+        <p class="glossary-item__def">"Non-fungible" just means "one of a kind." An NFT is a blockchain record proving you own a specific digital item. Think of it like a certificate of authenticity for digital art or collectibles.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">DeFi (Decentralized Finance)</div>
+        <p class="glossary-item__def">Financial services — lending, borrowing, earning interest — but without banks. Run by smart contracts on a blockchain. Anyone with a crypto wallet can access them.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">DAO</div>
+        <p class="glossary-item__def">Stands for "Decentralized Autonomous Organization." It's basically a company or club that's run by its members via votes, with the rules enforced by smart contracts instead of a boss.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">Mining</div>
+        <p class="glossary-item__def">The process of using computers to verify transactions and add them to the blockchain. Miners are rewarded with new crypto for their work. It uses a lot of electricity — that's the main downside.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">Gas Fee</div>
+        <p class="glossary-item__def">A small fee you pay to process a transaction on Ethereum. It goes to the computers (nodes) doing the verification work. Think of it like a tip for the people processing your payment.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">Seed Phrase</div>
+        <p class="glossary-item__def">A list of 12–24 random words that acts as the master password to your crypto wallet. If you lose it, your crypto is gone forever. If someone else gets it, they own your crypto. Guard it like your life.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">Decentralized</div>
+        <p class="glossary-item__def">Not controlled by any single company, government, or person. Instead, it's run by a network of computers all over the world that follow the same rules.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">Web3</div>
+        <p class="glossary-item__def">The vision of a new internet built on blockchain technology, where users — not corporations — own their data, accounts, and assets.</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">HODL</div>
+        <p class="glossary-item__def">A famous typo of "hold" that became crypto slang. It means keeping your crypto instead of selling it, especially when prices drop. The community turned it into "Hold On for Dear Life."</p>
+      </div>
+
+      <div class="glossary-item reveal">
+        <div class="glossary-item__term">Altcoin</div>
+        <p class="glossary-item__def">Any cryptocurrency that isn't Bitcoin. Ethereum, Solana, Dogecoin, and thousands of others are all "altcoins." Quality varies enormously — many are near-worthless.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA BANNER ===================== -->
+<section class="cta-banner" aria-labelledby="cta-title">
+  <div class="container">
+    <div class="cta-banner__content">
+      <h2 class="cta-banner__title" id="cta-title">
+        You're smarter than you think. Start learning today.
+      </h2>
+      <p class="cta-banner__subtitle">
+        The future of the internet is already here. Understanding it isn't a luxury — it's becoming essential.
+        Start with Module 1. It's free. It's friendly. And it actually makes sense.
+      </p>
+      <div style="display:flex;gap:var(--space-3);flex-wrap:wrap;justify-content:center;">
+        <a href="#modules" class="btn btn--gold btn--lg">Start Module 1 — It's Free →</a>
+        <a href="#glossary" class="btn btn--lg" style="background:rgba(255,255,255,0.15);color:#fff;border:2px solid rgba(255,255,255,0.4);">Explore the Glossary</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__inner">
+      <div>
+        <a href="#" class="footer__logo">Web<span>3</span> Bootcamp</a>
+        <p class="footer__tagline">Making the future understandable for everyone.</p>
+      </div>
+      <ul class="footer__links" role="list">
+        <li><a href="#what-is-web3">Start Here</a></li>
+        <li><a href="#modules">Modules</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#glossary">Glossary</a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">
+      © 2026 Web3 Bootcamp. Free forever. No financial advice — just education. Always do your own research before investing in anything.
+    </p>
+  </div>
+</footer>
+
+<!-- ===================== SCRIPTS ===================== -->
+<script>
+/* ---------- Dark mode toggle ---------- */
+(function () {
+  const toggle = document.querySelector('[data-theme-toggle]');
+  const root = document.documentElement;
+  let theme = matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light';
+  root.setAttribute('data-theme', theme);
+  function updateIcon() {
+    if (!toggle) return;
+    toggle.innerHTML = theme === 'dark'
+      ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+      : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    toggle.setAttribute('aria-label', 'Switch to ' + (theme === 'dark' ? 'light' : 'dark') + ' mode');
+  }
+  updateIcon();
+  toggle && toggle.addEventListener('click', function() {
+    theme = theme === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', theme);
+    updateIcon();
+  });
+})();
+
+/* ---------- Mobile nav ---------- */
+const mobileToggle = document.getElementById('mobile-toggle');
+const navMenu = document.getElementById('nav-menu');
+mobileToggle && mobileToggle.addEventListener('click', function() {
+  const isOpen = navMenu.classList.toggle('open');
+  mobileToggle.setAttribute('aria-expanded', isOpen);
+});
+
+/* ---------- Header scroll shadow ---------- */
+const header = document.getElementById('site-header');
+window.addEventListener('scroll', function() {
+  header && header.classList.toggle('scrolled', window.scrollY > 20);
+}, { passive: true });
+
+/* ---------- Scroll reveal ---------- */
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver(function(entries) {
+  entries.forEach(function(entry) {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+reveals.forEach(function(el) { observer.observe(el); });
+
+/* ---------- QUIZ ---------- */
+const quizData = [
+  {
+    question: "What is blockchain, in the simplest terms?",
+    options: [
+      "A very fast type of computer",
+      "A shared digital notebook that can't be secretly edited",
+      "A new kind of bank account",
+      "A programming language"
+    ],
+    correct: 1,
+    explanation: "Correct! Blockchain is essentially a shared record (like a notebook) that thousands of computers all keep a copy of. Because everyone has a copy, nobody can secretly change it."
+  },
+  {
+    question: "What does 'decentralized' mean?",
+    options: [
+      "Located in one central data center",
+      "Controlled by the government",
+      "Not controlled by any single company or person — spread across many computers",
+      "A type of encryption algorithm"
+    ],
+    correct: 2,
+    explanation: "Exactly right! Decentralized means no single person, company, or government is in charge. Instead, it's run by a network of computers that all follow the same rules."
+  },
+  {
+    question: "What is a cryptocurrency wallet?",
+    options: [
+      "A physical leather wallet with digital coins inside",
+      "An app that holds your password (key) to your crypto — not the coins themselves",
+      "A savings account at a crypto bank",
+      "A hardware device that mines Bitcoin"
+    ],
+    correct: 1,
+    explanation: "Great answer! A wallet doesn't hold the coins themselves — it holds your private key, which is the password that proves ownership. The coins live on the blockchain."
+  },
+  {
+    question: "What is a 'seed phrase'?",
+    options: [
+      "A secret word to log into your email",
+      "A list of 12–24 words that is the master password to your crypto wallet",
+      "A type of cryptocurrency",
+      "A code used to mine Ethereum"
+    ],
+    correct: 1,
+    explanation: "Correct! Your seed phrase is essentially the master key to your wallet. If someone gets it, they own your crypto. Never share it with anyone, ever."
+  },
+  {
+    question: "What is an NFT?",
+    options: [
+      "A type of cryptocurrency you can spend like cash",
+      "A blockchain record proving you own a unique digital item",
+      "A government-issued digital currency",
+      "A new social media platform"
+    ],
+    correct: 1,
+    explanation: "That's right! NFT stands for Non-Fungible Token. 'Non-fungible' means one-of-a-kind. It's a blockchain certificate of ownership for a specific digital item."
+  }
+];
+
+let currentQuestion = 0;
+let score = 0;
+let answered = false;
+
+function loadQuestion() {
+  const q = quizData[currentQuestion];
+  document.getElementById('quiz-question-text').textContent = q.question;
+  const optionsEl = document.getElementById('quiz-options');
+  optionsEl.innerHTML = '';
+  const letters = ['A', 'B', 'C', 'D'];
+  q.options.forEach(function(opt, i) {
+    const btn = document.createElement('button');
+    btn.className = 'quiz-option';
+    btn.setAttribute('role', 'listitem');
+    btn.innerHTML = '<span class="quiz-option__letter" aria-hidden="true">' + letters[i] + '</span>' + opt;
+    btn.addEventListener('click', function() { selectAnswer(i); });
+    optionsEl.appendChild(btn);
+  });
+  const pct = Math.round(((currentQuestion + 1) / quizData.length) * 100);
+  document.getElementById('quiz-progress-bar').style.width = pct + '%';
+  document.getElementById('quiz-progress-bar').setAttribute('aria-valuenow', pct);
+  document.getElementById('quiz-progress-text').textContent = 'Question ' + (currentQuestion + 1) + ' of ' + quizData.length;
+  document.getElementById('quiz-feedback').className = 'quiz-feedback';
+  document.getElementById('quiz-feedback').textContent = '';
+  document.getElementById('quiz-next-btn').style.display = 'none';
+  answered = false;
+}
+
+function selectAnswer(idx) {
+  if (answered) return;
+  answered = true;
+  const q = quizData[currentQuestion];
+  const options = document.querySelectorAll('.quiz-option');
+  const feedback = document.getElementById('quiz-feedback');
+  options.forEach(function(btn, i) {
+    btn.disabled = true;
+    if (i === q.correct) btn.classList.add('correct');
+    else if (i === idx) btn.classList.add('wrong');
+  });
+  if (idx === q.correct) {
+    score++;
+    feedback.textContent = '🎉 ' + q.explanation;
+    feedback.className = 'quiz-feedback correct show';
+  } else {
+    feedback.textContent = '❌ Not quite. ' + q.explanation;
+    feedback.className = 'quiz-feedback wrong show';
+  }
+  document.getElementById('quiz-score-text').textContent = 'Score: ' + score;
+  if (currentQuestion < quizData.length - 1) {
+    document.getElementById('quiz-next-btn').style.display = 'inline-flex';
+  } else {
+    setTimeout(showScore, 1500);
+  }
+}
+
+function showScore() {
+  document.getElementById('quiz-box').style.display = 'none';
+  const scoreScreen = document.getElementById('quiz-score-screen');
+  scoreScreen.style.display = 'block';
+  document.getElementById('quiz-final-score').textContent = score + '/' + quizData.length;
+  const msgs = ['Keep going — every expert started at zero. Try again!', 'Good start! Review the modules and give it another shot.', 'Not bad! You\'re getting the hang of it.', 'Great job! You really understand the basics.', 'Perfect score! You\'re ready to take on the world of Web3.'];
+  document.getElementById('quiz-final-msg').textContent = msgs[score] || msgs[4];
+}
+
+function restartQuiz() {
+  currentQuestion = 0;
+  score = 0;
+  document.getElementById('quiz-score-screen').style.display = 'none';
+  document.getElementById('quiz-box').style.display = 'block';
+  document.getElementById('quiz-score-text').textContent = 'Score: 0';
+  loadQuestion();
+}
+
+document.getElementById('quiz-next-btn').addEventListener('click', function() {
+  currentQuestion++;
+  loadQuestion();
+});
+
+loadQuestion();
+</script>
+
+</body>
+</html>
